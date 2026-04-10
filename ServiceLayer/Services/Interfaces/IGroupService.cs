@@ -3,10 +3,13 @@ namespace ServiceLayer.Services;
 
 public interface IGroupService
 {
-    Group Create(Group group);
-    Group Update(int id, Group group);
-    void Delete(int id);
-    Group GetById(int id);
-    List<Group> GetAll();
-    
+    CourseGroup CreateGroup(CourseGroup group);
+    CourseGroup UpdateGroup(int id, CourseGroup group);
+    void DeleteGroup(int id);
+    CourseGroup GetGroupById(int id);
+    List<CourseGroup> GetAllGroups();
+    CourseGroup GetAllGroupsByTeacher(string teacher);
+    CourseGroup GetAllGroupsByRoomCount(int roomCount);
+    Student CreateStudent(Student student);
+
 }   

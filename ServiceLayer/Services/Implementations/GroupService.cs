@@ -13,7 +13,7 @@ public class GroupService:IGroupService
         _groupRepository = new GroupRepository();
     }
     
-    public Group Create(Group group)
+    public CourseGroup CreateGroup(CourseGroup group)
     {
         group.Id = _count;
         _groupRepository.Create(group);
@@ -21,7 +21,7 @@ public class GroupService:IGroupService
         return group;
     }
 
-    public Group Update(int id, Group group)
+    public CourseGroup UpdateGroup(int id, CourseGroup group)
     {
         _groupRepository.Update(group);
         return group;
@@ -29,29 +29,44 @@ public class GroupService:IGroupService
 
     }
 
-    public void Delete(int id)
+    public void DeleteGroup(int id)
     {
-         Group group=_groupRepository.Get(l=>l.Id == id);
+         CourseGroup group=_groupRepository.Get(l=>l.Id == id);
         _groupRepository.Delete(group); 
 
     }
 
-    public Group GetById(int id)
+    public CourseGroup GetGroupById(int id)
     {
-        Group group = _groupRepository.Get(l=>l.Id == id );
+        CourseGroup group = _groupRepository.Get(l=>l.Id == id );
         if (group is null) return null;
         return group;
     }
 
-    public List<Group> GetAll()
+    public List<CourseGroup> GetAllGroups()
     {
         return _groupRepository.GetAll();
     }
-    public Group GetAllGroupsByTeacher(string teacher)
+    public CourseGroup GetAllGroupsByTeacher(string teacher)
     {
-        Group group = _groupRepository.Get(l=>l.Teacher == teacher);
+        CourseGroup group = _groupRepository.Get(l=>l.Teacher == teacher);
         if (group is null) return null;
         return group;
     }   
+
+    public CourseGroup GetAllGroupsByRoomCount(int roomCount)
+    {
+        CourseGroup group = _groupRepository.Get(l=>l.RoomCount == roomCount);
+        if (group is null) return null;
+        return group;
+    }
+
+    public Student CreateStudent(Student student)
+    {
+        student.Id = _count;
+        _groupRepository.Create(student);
+        _count++;
+        return student;
+    }
 }
 

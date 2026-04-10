@@ -14,7 +14,9 @@ namespace CourseSystem
             
             Helper.PrintConsole(ConsoleColor.Blue,"select 1 option: \n");
             GroupController groupController=new ();
-            Helper.PrintConsole(ConsoleColor.Green,"1. Create group,\n2. Get Group,\n3.GetAll Group,\n4.Delete Group,\n5.Update Group\n ");
+            Helper.PrintConsole(ConsoleColor.Green,"1. Create group,\n2. Get Group,\n3.GetAll Group," +
+                "\n4.Delete Group,\n5.Update Group" +
+                "\n6. Get All Groups By Teacher\n7. Get All Groups By Room Count\n8. Create Student\n");
             while (true)
             {
                 SelectOption:string selectOption = Console.ReadLine();
@@ -28,19 +30,25 @@ namespace CourseSystem
                             groupController.CreateGroup();
                             goto SelectOption;
                         case 2:
-                            groupController.GetById();
+                            groupController.GetGroupById();
                             goto SelectOption;
                         case 3:
-                            groupController.GetAll();
+                            groupController.GetAllGroups();
                             goto SelectOption;
                         case 4:
                             groupController.DeleteGroup();
                             goto SelectOption;
                         case 5:
-                            groupController.Update();
+                            groupController.UpdateGroup();
                             goto SelectOption;
                         case 6:
                             groupController.GetAllGroupsByTeacher();
+                            goto SelectOption;
+                        case 7:
+                            groupController.GetAllGroupsByRoom();
+                            goto SelectOption;
+                        case 8:
+                            groupController.CreateStudent();
                             goto SelectOption;
                     }
                 }

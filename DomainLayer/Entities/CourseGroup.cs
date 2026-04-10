@@ -2,7 +2,7 @@ using DomainLayer.Common;
 
 namespace DomainLayer.Entities;
 
-public class Group : BaseEntity
+public class CourseGroup : BaseEntity
 {
     public  string Name { get; set; }
     public  string Teacher { get; set; }

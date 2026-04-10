@@ -20,8 +20,8 @@ public class GroupController
         bool isRoomCount=int.TryParse(groupRoomCount, out roomCount);
         if (isRoomCount)
         {
-            Group group = new Group { Name = groupName, Teacher=teacherName, RoomCount = roomCount };
-            var result =_groupService.Create(group);
+            CourseGroup group = new CourseGroup { Name = groupName, Teacher=teacherName, RoomCount = roomCount };
+            var result =_groupService.CreateGroup(group);
                                 
             Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name},Teacher:{teacherName}, RoomCount: {group.RoomCount}\n");
         }
@@ -32,7 +32,7 @@ public class GroupController
         }
     }
 
-    public void GetById()
+    public void GetGroupById()
     {
         groupId:Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id: ");
         string groupId = Console.ReadLine();
@@ -40,10 +40,10 @@ public class GroupController
         bool isgroupId=int.TryParse(groupId, out id);
         if (isgroupId)
         {
-            Group group = _groupService.GetById(id);
+            CourseGroup group = _groupService.GetGroupById(id);
             if (group != null)
             {
-                Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, RoomCount: {group.RoomCount}\n");
+                Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, Teacher: {group.Teacher}, RoomCount: {group.RoomCount}\n");
             }
             else
             {
@@ -59,14 +59,14 @@ public class GroupController
         
     }
 
-    public void GetAll()
+    public void GetAllGroups()
     {
-        List<Group> groups = _groupService.GetAll();
+        List<CourseGroup> groups = _groupService.GetAllGroups();
         if (groups.Count != 0)
         {
             foreach (var group in groups)
             {
-                Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, RoomCount: {group.RoomCount}\n");
+                Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, Teacher: {group.Teacher}, RoomCount: {group.RoomCount}\n");
             }
         }
         else
@@ -76,7 +76,7 @@ public class GroupController
     }
 
 
-    public void Update()
+    public void UpdateGroup()
     {
         groupId:Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id: ");
         string groupId = Console.ReadLine();
@@ -84,7 +84,7 @@ public class GroupController
         bool isgroupId=int.TryParse(groupId, out id);
         if (isgroupId)
         {
-            Group group = _groupService.GetById(id);
+            CourseGroup group = _groupService.GetGroupById(id);
             if (group != null)
             {
                 Helper.PrintConsole(ConsoleColor.White, "Add new Group Name: ");
@@ -97,7 +97,7 @@ public class GroupController
                 {
                     group.Name = groupName;
                     group.RoomCount = roomCount;
-                    var result = _groupService.Update(id, group);
+                    var result = _groupService.UpdateGroup(id, group);
                     Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, RoomCount: {group.RoomCount}\n");
                 }
                 else
@@ -125,7 +125,7 @@ public class GroupController
           groupTeacher: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Teacher: ");
           string teacher=Console.ReadLine().Trim();
 
-        Group group=  _groupService.GetAllGroupsByTeacher(teacher);
+        CourseGroup group=  _groupService.GetAllGroupsByTeacher(teacher);
         if (group != null)
         {
             Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, Teacher:{group.Teacher}, RoomCount: {group.RoomCount}\n");
@@ -146,13 +146,54 @@ public class GroupController
         bool isgroupId=int.TryParse(groupId, out id);
         if (isgroupId)
         {
-            _groupService.Delete(id);
+            _groupService.DeleteGroup(id);
             Helper.PrintConsole(ConsoleColor.Green, "Group deleted successfully \n");
         }
         else
         {
             Helper.PrintConsole(ConsoleColor.Red, "Add correct id types: \n ");
             goto groupId;
+        }
+    }
+
+    public void GetAllGroupsByRoom()
+    {
+        groupRoom: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Room: ");
+        string room=Console.ReadLine().Trim();
+        int roomCount;
+        bool isRoomCount=int.TryParse(room, out roomCount);
+        CourseGroup group=  _groupService.GetAllGroupsByRoomCount(roomCount);
+        if (group != null)
+        {
+            Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, Teacher:{group.Teacher}, RoomCount: {group.RoomCount}\n");
+        }
+        else
+        {
+            Helper.PrintConsole(ConsoleColor.Red, "Group not found \n");
+            goto groupRoom;
+        }
+    }
+
+    public void CreateStudent()
+    {
+        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Name: ");
+        string studentName = Console.ReadLine().Trim();
+        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Surname: ");
+        string studentSurname = Console.ReadLine().Trim();
+        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Age: ");
+        string studentAge = Console.ReadLine();
+        int age;
+        bool isStudentAge=int.TryParse(studentAge, out age);
+        if (isStudentAge)
+        {
+            Student student = new Student { Name = studentName, Surname = studentSurname, Age = age };
+            var result = _groupService.CreateStudent(student);
+            Helper.PrintConsole(ConsoleColor.Green, $"Student Name: {student.Name}, Surname: {student.Surname}, Age: {student.Age}\n");
+        }
+        else
+        {
+            Helper.PrintConsole(ConsoleColor.Red, "Please enter a valid number! \n ");
+            CreateStudent();
         }
     }
 

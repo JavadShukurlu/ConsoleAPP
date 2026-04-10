@@ -5,14 +5,14 @@ using RepositoryLayer.Repositories.Interfaces;
 
 namespace RepositoryLayer.Repositories.Implementations;
 
-public class GroupRepository:IRepository<Group>
+public class GroupRepository:IRepository<CourseGroup>
 {
-    public void Create(Group data)
+    public void Create(CourseGroup data)
     {
         try
         {
             if (data is null) throw new NotFoundException("Data not found");
-            AppDbContext < Group > .datas.Add(data);
+            AppDbContext < CourseGroup > .datas.Add(data);
         }
         catch (Exception ex)
         {
@@ -21,7 +21,7 @@ public class GroupRepository:IRepository<Group>
         }
     }
 
-    public void Update(Group data)
+    public void Update(CourseGroup data)
     {
 
         try
@@ -36,7 +36,7 @@ public class GroupRepository:IRepository<Group>
         }
     }
 
-    public void Delete(Group data)
+    public void Delete(CourseGroup data)
     {
         try
         {
@@ -48,17 +48,42 @@ public class GroupRepository:IRepository<Group>
             Console.WriteLine(ex.Message);
         }
 
-        AppDbContext < Group > .datas.Remove(data); 
+        AppDbContext < CourseGroup > .datas.Remove(data); 
     }
 
-    public Group Get(Predicate<Group> predicate)
+    public CourseGroup Get(Predicate<CourseGroup> predicate)
     {
-        return predicate != null ? AppDbContext<Group>.datas.Find(predicate) : null;
+        return predicate != null ? AppDbContext<CourseGroup>.datas.Find(predicate) : null;
         
     }
 
-    public List<Group> GetAll(Predicate<Group> predicate=null)
+    public List<CourseGroup> GetAll(Predicate<CourseGroup> predicate=null)
     {
-        return predicate != null ? AppDbContext<Group>.datas.FindAll(predicate) : AppDbContext<Group>.datas;
+        return predicate != null ? AppDbContext<CourseGroup>.datas.FindAll(predicate) : AppDbContext<CourseGroup>.datas;
+    }
+
+    public List<CourseGroup> GetAllGroupsByTeacher(string teacher)
+    {
+        return AppDbContext<CourseGroup>.datas.FindAll(l=>l.Teacher == teacher);
+    }
+
+    public List<CourseGroup> GetAllGroupsByRoomCount(int roomCount)
+    {
+        return AppDbContext<CourseGroup>.datas.FindAll(l=>l.RoomCount == roomCount);
+    }
+
+
+    public void Create(Student data)
+    {
+        try
+        {
+            if (data is null) throw new NotFoundException("Data not found");
+            AppDbContext<Student>.datas.Add(data);
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex.Message);
+
+        }
     }
 }
