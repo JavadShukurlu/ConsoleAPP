@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C909E3-69D8-48CD-B476-F6E833656BAA}|CourseSystem\\CourseSystem.csproj|c:\\users\\cavad\\desktop\\consoleapp\\coursesystem\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C909E3-69D8-48CD-B476-F6E833656BAA}|CourseSystem\\CourseSystem.csproj|solutionrelative:coursesystem\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A858C8-AA29-4A57-B71C-E9DE39032D2B}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\cavad\\desktop\\consoleapp\\servicelayer\\services\\implementations\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A858C8-AA29-4A57-B71C-E9DE39032D2B}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\implementations\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A858C8-AA29-4A57-B71C-E9DE39032D2B}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\cavad\\desktop\\consoleapp\\servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A858C8-AA29-4A57-B71C-E9DE39032D2B}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9053E9D2-7288-432F-9285-8BA43D89DB40}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\cavad\\desktop\\consoleapp\\repositorylayer\\repositories\\implementations\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9053E9D2-7288-432F-9285-8BA43D89DB40}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\implementations\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C909E3-69D8-48CD-B476-F6E833656BAA}|CourseSystem\\CourseSystem.csproj|c:\\users\\cavad\\desktop\\consoleapp\\coursesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C909E3-69D8-48CD-B476-F6E833656BAA}|CourseSystem\\CourseSystem.csproj|solutionrelative:coursesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A357C881-6AEE-4682-B70D-1A7BFA9FE5DA}|DomainLayer\\DomainLayer.csproj|c:\\users\\cavad\\desktop\\consoleapp\\domainlayer\\entities\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A357C881-6AEE-4682-B70D-1A7BFA9FE5DA}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 442,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Interfaces\\IGroupService.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Interfaces\\IGroupService.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Interfaces\\IGroupService.cs",
+              "RelativeToolTip": "ServiceLayer\\Services\\Interfaces\\IGroupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T08:28:45.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroupController.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Controllers\\GroupController.cs",
+              "RelativeDocumentMoniker": "CourseSystem\\Controllers\\GroupController.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Controllers\\GroupController.cs*",
+              "RelativeToolTip": "CourseSystem\\Controllers\\GroupController.cs*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwH0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:33:04.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CourseSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
+              "RelativeToolTip": "CourseSystem\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:31:58.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\DomainLayer\\Entities\\Group.cs",
+              "RelativeDocumentMoniker": "DomainLayer\\Entities\\Group.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\DomainLayer\\Entities\\Group.cs",
+              "RelativeToolTip": "DomainLayer\\Entities\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:24:43.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GroupService.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAWwBIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:20:44.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\GroupRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Implementations\\GroupRepository.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\GroupRepository.cs",
+              "RelativeToolTip": "RepositoryLayer\\Repositories\\Implementations\\GroupRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAMwA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:16:29.243Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 142,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
