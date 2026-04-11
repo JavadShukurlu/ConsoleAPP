@@ -61,12 +61,10 @@ public class GroupService:IGroupService
         return group;
     }
 
-    public Student CreateStudent(Student student)
-    {
-        student.Id = _count;
-        _groupRepository.Create(student);
-        _count++;
-        return student;
-    }
+   
+
+    
+
+   
 }
 

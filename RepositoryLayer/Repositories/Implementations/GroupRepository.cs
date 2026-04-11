@@ -73,17 +73,5 @@ public class GroupRepository:IRepository<CourseGroup>
     }
 
 
-    public void Create(Student data)
-    {
-        try
-        {
-            if (data is null) throw new NotFoundException("Data not found");
-            AppDbContext<Student>.datas.Add(data);
-        }
-        catch (Exception ex)
-        {
-            Console.WriteLine(ex.Message);
-
-        }
-    }
+    
 }

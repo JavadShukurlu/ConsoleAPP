@@ -14,9 +14,11 @@ namespace CourseSystem
             
             Helper.PrintConsole(ConsoleColor.Blue,"select 1 option: \n");
             GroupController groupController=new ();
+            StudentController studentController=new ();
             Helper.PrintConsole(ConsoleColor.Green,"1. Create group,\n2. Get Group,\n3.GetAll Group," +
                 "\n4.Delete Group,\n5.Update Group" +
-                "\n6. Get All Groups By Teacher\n7. Get All Groups By Room Count\n8. Create Student\n");
+                "\n6. Get All Groups By Teacher\n7. Get All Groups By Room Count\n8. Create Student\n9. Update Student" +
+                "\n10. Get Student By Id \n11. Delete Student \n");
             while (true)
             {
                 SelectOption:string selectOption = Console.ReadLine();
@@ -48,7 +50,16 @@ namespace CourseSystem
                             groupController.GetAllGroupsByRoom();
                             goto SelectOption;
                         case 8:
-                            groupController.CreateStudent();
+                            studentController.CreateStudent();
+                            goto SelectOption;
+                        case 9:
+                            studentController.UpdateStudent();
+                            goto SelectOption;
+                        case 10:
+                            studentController.GetStudentById();
+                            goto SelectOption;
+                        case 11:
+                            studentController.DeleteStudent();
                             goto SelectOption;
                     }
                 }

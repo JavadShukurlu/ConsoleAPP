@@ -10,6 +10,6 @@ public interface IGroupService
     List<CourseGroup> GetAllGroups();
     CourseGroup GetAllGroupsByTeacher(string teacher);
     CourseGroup GetAllGroupsByRoomCount(int roomCount);
-    Student CreateStudent(Student student);
+    
 
 }   

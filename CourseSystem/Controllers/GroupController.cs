@@ -174,28 +174,7 @@ public class GroupController
         }
     }
 
-    public void CreateStudent()
-    {
-        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Name: ");
-        string studentName = Console.ReadLine().Trim();
-        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Surname: ");
-        string studentSurname = Console.ReadLine().Trim();
-        Helper.PrintConsole(ConsoleColor.Blue, "Add Student Age: ");
-        string studentAge = Console.ReadLine();
-        int age;
-        bool isStudentAge=int.TryParse(studentAge, out age);
-        if (isStudentAge)
-        {
-            Student student = new Student { Name = studentName, Surname = studentSurname, Age = age };
-            var result = _groupService.CreateStudent(student);
-            Helper.PrintConsole(ConsoleColor.Green, $"Student Name: {student.Name}, Surname: {student.Surname}, Age: {student.Age}\n");
-        }
-        else
-        {
-            Helper.PrintConsole(ConsoleColor.Red, "Please enter a valid number! \n ");
-            CreateStudent();
-        }
-    }
+    
 
 
 }
