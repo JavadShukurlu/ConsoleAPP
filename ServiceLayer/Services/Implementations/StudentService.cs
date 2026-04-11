@@ -42,5 +42,14 @@ namespace ServiceLayer.Services.Implementations
             _studentRepository.Delete(student);
 
         }
+        public List<Student>GetAllStudentsByGroupId(int groupId)
+        {
+            return _studentRepository.GetAll(s => s.Group.Id == groupId);
+        }
+
+        public List<Student> GetAllStudentsByAge(int age)
+        {
+            return _studentRepository.GetAll(s => s.Age == age);
+        }
     }
 }

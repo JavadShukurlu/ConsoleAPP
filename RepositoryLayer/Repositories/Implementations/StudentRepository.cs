@@ -5,6 +5,7 @@ using RepositoryLayer.Repositories.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace RepositoryLayer.Repositories.Implementations
 {
@@ -62,5 +63,13 @@ namespace RepositoryLayer.Repositories.Implementations
 
             }
         }
+
+        public void GetAllStudentsByGroupId(int groupId)
+        {
+            List<Student> students = AppDbContext<Student>.datas.FindAll(s => s.Group.Id == groupId);
+            if (students is null) throw new NotFoundException("Data not found");
+        }
+
+
     }
 }
