@@ -51,5 +51,14 @@ namespace ServiceLayer.Services.Implementations
         {
             return _studentRepository.GetAll(s => s.Age == age);
         }
+        public List<Student> SearchStudentsByName(string name)
+        {
+            return _studentRepository.GetAll(s => s.Name.ToLower().Trim() == name.ToLower().Trim());
+        }
+
+        public List<Student> SearchStudentsBySurname(string surname)
+        {
+            return _studentRepository.GetAll(s => s.Surname.ToLower().Trim() == surname.ToLower().Trim());
+        }
     }
 }

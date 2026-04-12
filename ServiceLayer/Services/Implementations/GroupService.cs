@@ -61,10 +61,18 @@ public class GroupService:IGroupService
         return group;
     }
 
-   
+    public CourseGroup SearchGroupsByName(string name)
+    {
+        CourseGroup group = _groupRepository.Get(l=>l.Name.ToLower().Trim() == name.ToLower().Trim());
+        if (group is null) return null;
+        return group;
+    }
 
-    
 
-   
+
+
+
+
+
 }
 

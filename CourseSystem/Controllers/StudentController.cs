@@ -211,5 +211,42 @@ namespace CourseSystem.Controllers
                 goto SelectCase;
             }
         }
+
+        public void SearchStudentsByName()
+        {
+        SelectCase: Helper.PrintConsole(ConsoleColor.Blue, "Add Student Name: ");
+            string studentName = Console.ReadLine().Trim();
+            var students = _studentService.SearchStudentsByName(studentName);
+            if (students != null && students.Count > 0)
+            {
+                foreach (var student in students)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Student Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, Age: {student.Age}\n");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "No students found with the specified name \n");
+                goto SelectCase;
+            }
+        }
+        public void SearchStudentsBySurname()
+        {
+        SelectCase: Helper.PrintConsole(ConsoleColor.Blue, "Add Student Surname: ");
+            string studentSurname = Console.ReadLine().Trim();
+            var students = _studentService.SearchStudentsBySurname(studentSurname);
+            if (students != null && students.Count > 0)
+            {
+                foreach (var student in students)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Student Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, Age: {student.Age}\n");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "No students found with the specified surname \n");
+                goto SelectCase;
+            }
+        }
     }
 }

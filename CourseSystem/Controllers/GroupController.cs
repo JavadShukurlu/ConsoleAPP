@@ -11,9 +11,9 @@ public class GroupController
     public void CreateGroup()
     {
         Helper.PrintConsole(ConsoleColor.Blue, "Add Group Name: ");
-        string groupName = Console.ReadLine().Trim();
+        string groupName = Console.ReadLine();
         Helper.PrintConsole(ConsoleColor.Blue, "Add Group's Teacher:");
-        string teacherName = Console.ReadLine().Trim();    
+        string teacherName = Console.ReadLine();   
         SelectCase:Helper.PrintConsole(ConsoleColor.Blue,"Add Group Roomcount: ");
         string groupRoomCount = Console.ReadLine();
         int roomCount;
@@ -174,7 +174,23 @@ public class GroupController
         }
     }
 
-    
+    public void SearchGroupsByName()
+    {
+        groupName: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Name: ");
+        string name=Console.ReadLine();
+        CourseGroup group=  _groupService.SearchGroupsByName(name);
+        if (group != null)
+        {
+            Helper.PrintConsole(ConsoleColor.Green, $"Group Id: {group.Id}, Name: {group.Name}, Teacher:{group.Teacher}, RoomCount: {group.RoomCount}\n");
+        }
+        else
+        {
+            Helper.PrintConsole(ConsoleColor.Red, "Group not found \n");
+            goto groupName;
+        }
+    }
+
+
 
 
 }
