@@ -42,24 +42,11 @@
       "DocumentGroups": [
         {
           "DockedHeight": 442,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GroupService.cs",
-              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
-              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
-              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
-              "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAwwEEAAABkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T15:04:45.872Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -71,8 +58,32 @@
               "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\StudentService.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAAwDwAAABqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T14:41:48.425Z",
+              "WhenOpened": "2026-04-11T14:41:48.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CourseSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
+              "RelativeToolTip": "CourseSystem\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwEIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:29:08.255Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroupService.cs",
+              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEEAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:04:45.872Z"
             },
             {
               "$type": "Document",
@@ -100,29 +111,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
-              "RelativeDocumentMoniker": "CourseSystem\\Program.cs",
-              "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Program.cs",
-              "RelativeToolTip": "CourseSystem\\Program.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAAwE4AAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T14:29:08.255Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "StudentController.cs",
               "DocumentMoniker": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "CourseSystem\\Controllers\\StudentController.cs",
               "ToolTip": "C:\\Users\\cavad\\Desktop\\ConsoleApp\\CourseSystem\\Controllers\\StudentController.cs",
               "RelativeToolTip": "CourseSystem\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAOMAAAAAAAAAAADgv+wAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAswKUAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T14:28:04.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T14:28:04.862Z"
             },
             {
               "$type": "Document",
@@ -134,8 +131,7 @@
               "RelativeToolTip": "CourseSystem\\Controllers\\GroupController.cs",
               "ViewState": "AgIAAJ0AAAAAAAAAAAAswLMAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T14:28:00.09Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T14:28:00.09Z"
             },
             {
               "$type": "Document",

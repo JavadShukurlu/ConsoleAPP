@@ -163,7 +163,7 @@ namespace CourseSystem.Controllers
             if (isgroupId)
             {
                 var students = _studentService.GetAllStudentsByGroupId(id);
-                if (students != null)
+                if (students != null && students.Count > 0)
                 {
                     foreach (var student in students)
                     {

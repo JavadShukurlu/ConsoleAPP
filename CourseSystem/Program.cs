@@ -64,10 +64,10 @@ namespace CourseSystem
                             studentController.DeleteStudent();
                             goto SelectOption;
                         case 12:
-                            studentController.GetAllStudentsByGroupId();
+                            studentController.GetAllStudentsByAge();
                             goto SelectOption;
                         case 13:
-                            studentController.GetAllStudentsByAge();
+                            studentController.GetAllStudentsByGroupId();
                             goto SelectOption;
                         case 14:
                             groupController.SearchGroupsByName();
@@ -78,6 +78,7 @@ namespace CourseSystem
                         case 16:
                             studentController.SearchStudentsBySurname();
                             goto SelectOption;
+
                     }
                 }
                 else
